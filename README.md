@@ -118,8 +118,10 @@ Edit the respective page components in `src/pages/` to update content.
 
 ### GitHub Pages
 
-Every push to `main` automatically builds and deploys the site. Once the first
-deployment completes, the site is available at:
+In repository **Settings → Pages**, select **GitHub Actions** as the build and
+deployment source. Then run the **Deploy to GitHub Pages** workflow once from
+the Actions tab. After that, every push to `main` automatically deploys the
+site at:
 
 https://alimusawir.github.io/Eyezen/
 
