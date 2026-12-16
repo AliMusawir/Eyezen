@@ -1,0 +1,7 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#dbeafe"/>
+  <path d="M 300 120 L 380 180 L 360 185 L 380 240 L 300 210 L 220 240 L 240 185 L 220 180 Z" fill="#3b82f6"/>
+  <circle cx="300" cy="170" r="15" fill="#93c5fd"/>
+  <ellipse cx="300" cy="300" rx="80" ry="20" fill="#3b82f6" opacity="0.3"/>
+  <text x="300" y="360" font-family="Arial" font-size="24" fill="#3b82f6" text-anchor="middle" font-weight="bold">Travel & Hospitality</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#e0f2fe"/>
+  
+  <!-- Team Members -->
+  <g transform="translate(100, 150)">
+    <circle cx="50" cy="50" r="40" fill="#3b82f6"/>
+    <rect x="20" y="90" width="60" height="80" rx="30" fill="#3b82f6"/>
+  </g>
+  
+  <g transform="translate(220, 150)">
+    <circle cx="50" cy="50" r="40" fill="#8b5cf6"/>
+    <rect x="20" y="90" width="60" height="80" rx="30" fill="#8b5cf6"/>
+  </g>
+  
+  <g transform="translate(340, 150)">
+    <circle cx="50" cy="50" r="40" fill="#10b981"/>
+    <rect x="20" y="90" width="60" height="80" rx="30" fill="#10b981"/>
+  </g>
+  
+  <g transform="translate(460, 150)">
+    <circle cx="50" cy="50" r="40" fill="#f59e0b"/>
+    <rect x="20" y="90" width="60" height="80" rx="30" fill="#f59e0b"/>
+  </g>
+  
+  <text x="300" y="80" font-family="Arial" font-size="32" fill="#1e293b" text-anchor="middle" font-weight="bold">Our Team</text>
+</svg>

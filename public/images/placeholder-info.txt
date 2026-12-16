@@ -1,0 +1,84 @@
+Image Assets Needed for EyeZen BPO Website
+===========================================
+
+Please add the following images to this directory for the website to display properly:
+
+HERO & GENERAL:
+- hero-illustration.svg (or hero-illustration.png) - Main hero section illustration
+- hero-placeholder.png - Fallback for hero section
+
+SERVICES:
+- customer-support.jpg - Customer support service image
+- technical-support.jpg - Technical support service image
+- back-office.jpg - Back office operations image
+- data-entry.jpg - Data entry service image
+- customer-support-detail.jpg - Detailed customer support page
+- technical-support-detail.jpg - Detailed technical support page
+- back-office-detail.jpg - Detailed back office page
+- data-entry-detail.jpg - Detailed data entry page
+- service-placeholder.png - Fallback for service images
+
+ABOUT US:
+- about-team.jpg - Team photo for about page
+- about-placeholder.png - Fallback for about images
+
+TEAM MEMBERS:
+- team-1.jpg - CEO photo
+- team-2.jpg - COO photo
+- team-3.jpg - Head of Technology photo
+- team-4.jpg - Director of Client Services photo
+- team-placeholder.png - Fallback for team photos
+
+INDUSTRIES:
+- industry-ecommerce.jpg - E-commerce industry image
+- industry-healthcare.jpg - Healthcare industry image
+- industry-technology.jpg - Technology industry image
+- industry-finance.jpg - Finance industry image
+- industry-telecom.jpg - Telecommunications industry image
+- industry-travel.jpg - Travel & hospitality industry image
+- industry-placeholder.png - Fallback for industry images
+
+IMAGE SPECIFICATIONS:
+====================
+
+Hero Images:
+- Recommended size: 800x600px or larger
+- Format: PNG or SVG for illustrations, JPG for photos
+- File size: Keep under 200KB for optimal loading
+
+Service Images:
+- Recommended size: 600x400px
+- Format: JPG
+- File size: Keep under 150KB
+
+Team Photos:
+- Recommended size: 400x400px (square)
+- Format: JPG
+- File size: Keep under 100KB
+
+Industry Images:
+- Recommended size: 600x400px
+- Format: JPG
+- File size: Keep under 150KB
+
+TIPS:
+=====
+- Use high-quality professional images
+- Optimize images before uploading (use tools like TinyPNG or ImageOptim)
+- Ensure images match your brand colors and style
+- Use consistent image styles across the website
+- Consider using stock photos from Unsplash, Pexels, or Freepik if needed
+
+FREE IMAGE RESOURCES:
+====================
+- Unsplash: https://unsplash.com
+- Pexels: https://pexels.com
+- Freepik: https://freepik.com
+- unDraw: https://undraw.co (for illustrations)
+- Flaticon: https://flaticon.com (for icons)
+
+ALTERNATIVE:
+===========
+If you don't have images ready, the website will use the onerror fallback mechanism
+to display placeholder images. However, for a professional appearance, please add
+real images as soon as possible.
