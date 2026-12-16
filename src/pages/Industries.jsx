@@ -1,4 +1,8 @@
 import { Link } from 'react-router-dom';
+import healthcareImage from '../../images/hp.jpeg';
+import ecommerceImage from '../../images/industry-ecommerce.jpeg';
+import financeImage from '../../images/industry-finance.jpeg';
+import technologyImage from '../../images/industry-technology.jpeg';
 import './Pages.css';
 
 function Industries() {
@@ -15,7 +19,7 @@ function Industries() {
         <div className="container">
           <div className="detail-grid">
             <div className="detail-image">
-              <img src="/images/hp.jpeg" alt="Healthcare" />
+              <img src={healthcareImage} alt="Healthcare" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>
@@ -49,7 +53,7 @@ function Industries() {
 
           <div className="detail-grid reverse">
             <div className="detail-image">
-              <img src="/images/industry-ecommerce.jpeg" alt="E-commerce & Retail" />
+              <img src={ecommerceImage} alt="E-commerce & Retail" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>
@@ -82,7 +86,7 @@ function Industries() {
 
           <div className="detail-grid">
             <div className="detail-image">
-              <img src="/images/industry-finance.jpeg" alt="Finance & Banking" />
+              <img src={financeImage} alt="Finance & Banking" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>
@@ -115,7 +119,7 @@ function Industries() {
 
           <div className="detail-grid reverse">
             <div className="detail-image">
-              <img src="/images/industry-technology.jpeg" alt="Technology & SaaS" />
+              <img src={technologyImage} alt="Technology & SaaS" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>

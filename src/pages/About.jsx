@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import teamImage from '../../images/team-1.jpeg';
 import './Pages.css';
 
 function About() {
@@ -33,7 +34,7 @@ function About() {
               </p>
             </div>
             <div className="about-image">
-              <img src="/images/team-1.jpeg" alt="Our Team" />
+              <img src={teamImage} alt="Our Team" />
             </div>
           </div>
         </div>
@@ -167,7 +168,7 @@ function About() {
           <div className="team-grid">
             <div className="team-card">
               <div className="team-image">
-                <img src="/images/team-1.jpg" alt="John Smith" />
+                <img src={`${import.meta.env.BASE_URL}images/team-1.jpg`} alt="John Smith" />
               </div>
               <h3 className="team-name">John Smith</h3>
               <p className="team-role">CEO & Founder</p>
@@ -179,7 +180,7 @@ function About() {
 
             <div className="team-card">
               <div className="team-image">
-                <img src="/images/team-2.jpg" alt="Sarah Johnson" />
+                <img src={`${import.meta.env.BASE_URL}images/team-2.jpg`} alt="Sarah Johnson" />
               </div>
               <h3 className="team-name">Sarah Johnson</h3>
               <p className="team-role">COO</p>
@@ -191,7 +192,7 @@ function About() {
 
             <div className="team-card">
               <div className="team-image">
-                <img src="/images/team-3.jpg" alt="Michael Chen" />
+                <img src={`${import.meta.env.BASE_URL}images/team-3.jpg`} alt="Michael Chen" />
               </div>
               <h3 className="team-name">Michael Chen</h3>
               <p className="team-role">CTO</p>
@@ -203,7 +204,7 @@ function About() {
 
             <div className="team-card">
               <div className="team-image">
-                <img src="/images/team-4.jpg" alt="Emily Brown" />
+                <img src={`${import.meta.env.BASE_URL}images/team-4.jpg`} alt="Emily Brown" />
               </div>
               <h3 className="team-name">Emily Brown</h3>
               <p className="team-role">VP of Operations</p>

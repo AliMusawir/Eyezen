@@ -1,4 +1,7 @@
 import { Link } from 'react-router-dom';
+import customerSupportImage from '../../images/customer support.jpeg';
+import technicalSupportImage from '../../images/ts.jpeg';
+import backOfficeImage from '../../images/back-office.jpeg';
 import './Pages.css';
 
 function Services() {
@@ -15,7 +18,7 @@ function Services() {
         <div className="container">
           <div className="detail-grid">
             <div className="detail-image">
-              <img src="/images/customer support.jpeg" alt="Customer Support" />
+              <img src={customerSupportImage} alt="Customer Support" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>
@@ -55,7 +58,7 @@ function Services() {
 
           <div className="detail-grid reverse">
             <div className="detail-image">
-              <img src="/images/ts.jpeg" alt="Technical Support" />
+              <img src={technicalSupportImage} alt="Technical Support" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>
@@ -95,7 +98,7 @@ function Services() {
 
           <div className="detail-grid">
             <div className="detail-image">
-              <img src="/images/back-office.jpeg" alt="Back Office Support" />
+              <img src={backOfficeImage} alt="Back Office Support" />
             </div>
             <div className="detail-content">
               <div className="detail-icon"></div>

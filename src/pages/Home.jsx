@@ -1,4 +1,8 @@
 import { Link } from 'react-router-dom';
+import frontpageImage from '../../images/frontpage.jpeg';
+import customerSupportImage from '../../images/customer support.jpeg';
+import technicalSupportImage from '../../images/ts.jpeg';
+import backOfficeImage from '../../images/back-office.jpeg';
 import './Home.css';
 
 function Home() {
@@ -43,7 +47,7 @@ function Home() {
             </div>
           </div>
           <div className="hero-image-wrapper">
-            <img src="/images/frontpage.jpeg" alt="BPO Services" />
+            <img src={frontpageImage} alt="BPO Services" />
           </div>
         </div>
       </section>
@@ -65,7 +69,7 @@ function Home() {
             {/* Customer Support */}
             <div className="service-row">
               <div className="service-row-image">
-                <img src="/images/customer support.jpeg" alt="Customer Support" />
+                <img src={customerSupportImage} alt="Customer Support" />
                 <div className="service-row-badge">24 / 7</div>
               </div>
               <div className="service-row-body">
@@ -90,7 +94,7 @@ function Home() {
             {/* Technical Support */}
             <div className="service-row service-row-reverse">
               <div className="service-row-image">
-                <img src="/images/ts.jpeg" alt="Technical Support" />
+                <img src={technicalSupportImage} alt="Technical Support" />
                 <div className="service-row-badge">L1 – L3</div>
               </div>
               <div className="service-row-body">
@@ -115,7 +119,7 @@ function Home() {
             {/* Back Office */}
             <div className="service-row">
               <div className="service-row-image">
-                <img src="/images/back-office.jpeg" alt="Back Office" />
+                <img src={backOfficeImage} alt="Back Office" />
                 <div className="service-row-badge">End-to-End</div>
               </div>
               <div className="service-row-body">

@@ -116,6 +116,15 @@ Edit the respective page components in `src/pages/` to update content.
 
 ## 🌐 Deployment
 
+### GitHub Pages
+
+Every push to `main` automatically builds and deploys the site. Once the first
+deployment completes, the site is available at:
+
+https://alimusawir.github.io/Eyezen/
+
+The workflow can also be started manually from the repository's Actions tab.
+
 ### Netlify
 ```bash
 npm run build
